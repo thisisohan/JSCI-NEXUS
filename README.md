@@ -104,9 +104,20 @@ Each transfer is linked to an order, with separate quantities for each garment s
 
 ## Demo source code
 
-These selected files show how JSCI NEXUS handles orders and production handoffs. The full application and its dependencies are kept private.
+These files come from the JSCI NEXUS theme and plugin. They show the screens people use and the code behind the workflow. The full application and its dependencies are kept private.
 
-### Application workflows
+### Theme templates
+
+| File | What it shows |
+| --- | --- |
+| [Order entry](demo%20source%20code/theme/order%20entry.php) | The order form, size breakdowns, department deadlines, and shipment closeout. |
+| [Production entry](demo%20source%20code/theme/Production%20Entry.php) | The forms for recording fabric in kilograms and garment quantities by size. |
+| [Transactions](demo%20source%20code/theme/Transactions.php) | The screen for finding and reviewing recorded production movements. |
+| [Incoming transfer](demo%20source%20code/theme/transfer-modal-template.php) | The confirmation screen where the receiving team reviews the batch before accepting or declining it. |
+| [Reports dashboard](demo%20source%20code/theme/report-dashboard.php) | The main reports screen, with factory totals, order progress, and links to detailed reports. |
+| [Department overview](demo%20source%20code/theme/single-reports/department-overall-status.php) | The report that compares department targets, production, stock, and pending transfers for an order. |
+
+### Plugin workflows
 
 | File | What it shows |
 | --- | --- |
