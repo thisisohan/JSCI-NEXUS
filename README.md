@@ -117,17 +117,13 @@ These selected files show how JSCI NEXUS handles orders and production handoffs.
 | [Transaction numbering](demo%20source%20code/plugin/class-sequence.php) | Uses a database lock to allocate the next transaction number when requests overlap. |
 
 <details>
-<summary>Supporting theme, browser, and plugin files</summary>
+<summary>Supporting plugin files</summary>
 
 | File | What it shows |
 | --- | --- |
 | [Plugin entry file](demo%20source%20code/plugin/app-nexus.php) | Plugin metadata, component loading, and how App Nexus starts in WordPress. |
 | [Date and time helpers](demo%20source%20code/plugin/class-date-time.php) | Keeps dates and timestamps consistent across the app and its database. |
 | [Browser date formatting](demo%20source%20code/plugin/assets/js/date-time.js) | Formats dates and times consistently in the interface. |
-| [Theme functions](demo%20source%20code/theme/functions.php) | Theme setup, navigation, asset loading, and WordPress integration. |
-| [Theme stylesheet](demo%20source%20code/theme/style.css) | Shared styling for the application interface. |
-| [Mobile stylesheet](demo%20source%20code/theme/css_for_mobile_only.css) | Adapts the navigation, forms, and reports to smaller screens. |
-| [Theme navigation script](demo%20source%20code/theme/theme.js) | Mobile menu controls, submenu behavior, and keyboard dismissal. |
 
 The plugin entry file retains its original license notice. [GPL version 2 text](demo%20source%20code/plugin/COPYING)
 
