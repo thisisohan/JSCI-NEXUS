@@ -104,22 +104,34 @@ Each transfer is linked to an order, with separate quantities for each garment s
 
 ## Demo source code
 
-These files are selected from the JSCI NEXUS WordPress theme and plugin for code review. They cover interface setup, reporting, inventory calculations, and transaction numbering. The full application and its dependencies are kept private.
+These selected files show how JSCI NEXUS handles orders and production handoffs. The full application and its dependencies are kept private.
+
+### Application workflows
 
 | File | What it shows |
 | --- | --- |
+| [Order controller](demo%20source%20code/plugin/class-rest-orders-controller.php) | Creates and updates orders, records size quantities and department deadlines, and compares planned and shipped quantities at completion. |
+| [Production transactions controller](demo%20source%20code/plugin/class-rest-transactions-controller.php) | Records production movements and handles the receiving department’s confirmation or decline of a transfer. |
+| [Department targets](demo%20source%20code/plugin/class-department-target-status.php) | Calculates progress by size or weight and records whether targets were met by the deadline. |
+| [Stock ledger](demo%20source%20code/plugin/class-stock-ledger.php) | Calculates available stock before and after production from recorded movements. |
+| [Transaction numbering](demo%20source%20code/plugin/class-sequence.php) | Uses a database lock to allocate the next transaction number when requests overlap. |
+
+<details>
+<summary>Supporting theme, browser, and plugin files</summary>
+
+| File | What it shows |
+| --- | --- |
+| [Plugin entry file](demo%20source%20code/plugin/app-nexus.php) | Plugin metadata, component loading, and how App Nexus starts in WordPress. |
+| [Date and time helpers](demo%20source%20code/plugin/class-date-time.php) | Keeps dates and timestamps consistent across the app and its database. |
+| [Browser date formatting](demo%20source%20code/plugin/assets/js/date-time.js) | Formats dates and times consistently in the interface. |
 | [Theme functions](demo%20source%20code/theme/functions.php) | Theme setup, navigation, asset loading, and WordPress integration. |
 | [Theme stylesheet](demo%20source%20code/theme/style.css) | Shared styling for the application interface. |
 | [Mobile stylesheet](demo%20source%20code/theme/css_for_mobile_only.css) | Adapts the navigation, forms, and reports to smaller screens. |
 | [Theme navigation script](demo%20source%20code/theme/theme.js) | Mobile menu controls, submenu behavior, and keyboard dismissal. |
-| [Plugin entry file](demo%20source%20code/plugin/app-nexus.php) | Plugin metadata, component loading, and how App Nexus starts in WordPress. |
-| [Department targets](demo%20source%20code/plugin/class-department-target-status.php) | Calculates progress by size or weight and records whether targets were met by the deadline. |
-| [Date and time helpers](demo%20source%20code/plugin/class-date-time.php) | Keeps dates and timestamps consistent across the app and its database. |
-| [Browser date formatting](demo%20source%20code/plugin/assets/js/date-time.js) | Formats dates and times consistently in the interface. |
-| [Transaction numbering](demo%20source%20code/plugin/class-sequence.php) | Uses a database lock to allocate the next transaction number when requests overlap. |
-| [Stock ledger](demo%20source%20code/plugin/class-stock-ledger.php) | Calculates available stock before and after production from recorded movements. |
 
 The plugin entry file retains its original license notice. [GPL version 2 text](demo%20source%20code/plugin/COPYING)
+
+</details>
 
 ## About this repository
 
