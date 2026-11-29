@@ -4,7 +4,7 @@
 
 I built JSCI NEXUS for **JS Cotton International**. Its production teams use it daily to plan orders, record work by department, confirm transfers, and see what still needs to happen before shipment.
 
-[Case study](#case-study) · [Production overview](#production-overview) · [Order workflow](#order-workflow) · [Materials](#materials-and-outside-processing) · [Team settings and notices](#team-settings-and-notices) · [Built with](#built-with) · [Example source files](#example-source-files)
+[Case study](#case-study) · [Production overview](#production-overview) · [Order workflow](#order-workflow) · [Materials](#materials-and-outside-processing) · [Team settings and notices](#team-settings-and-notices) · [Built with](#built-with) · [Demo source code](#demo-source-code)
 
 ## Case study
 
@@ -100,17 +100,22 @@ JSCI NEXUS uses a custom WordPress plugin and theme, PHP and MySQL on the server
 
 Each transfer is linked to an order, with separate quantities for each garment size. The receiving queue, transaction history, and department reports use those same records.
 
-## Example source files
+<a name="example-source-files"></a>
+
+## Demo source code
 
 These files are selected from the JSCI NEXUS WordPress theme and plugin for code review. They show how the interface is set up and how the plugin loads its components. The full application and the dependencies needed to run it are kept private.
 
 | File | What it shows |
 | --- | --- |
-| [Theme functions](examples/theme/functions.php) | Theme setup, navigation, asset loading, and integration with WordPress. |
-| [Theme stylesheet](examples/theme/style.css) | Shared styling for the application interface. |
-| [Plugin entry file](examples/plugin/app-nexus.php) | Plugin metadata, component loading, and how App Nexus starts in WordPress. |
+| [Theme functions](demo%20source%20code/theme/functions.php) | Theme setup, navigation, asset loading, and WordPress integration. |
+| [Theme stylesheet](demo%20source%20code/theme/style.css) | Shared styling for the application interface. |
+| [Theme navigation script](demo%20source%20code/theme/theme.js) | Mobile menu controls, submenu behavior, and keyboard dismissal. |
+| [Plugin entry file](demo%20source%20code/plugin/app-nexus.php) | Plugin metadata, component loading, and how App Nexus starts in WordPress. |
+| [Department targets](demo%20source%20code/plugin/class-department-target-status.php) | Calculates progress by size or weight and records whether targets were met by the deadline. |
+| [Date and time helpers](demo%20source%20code/plugin/class-date-time.php) | Keeps dates and timestamps consistent across the app and its database. |
 
-The plugin entry file retains its original license notice. [GPL version 2 text](examples/plugin/COPYING)
+The plugin entry file retains its original license notice. [GPL version 2 text](demo%20source%20code/plugin/COPYING)
 
 ## About this repository
 
